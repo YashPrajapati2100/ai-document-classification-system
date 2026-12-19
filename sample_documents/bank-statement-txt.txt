@@ -1,0 +1,6 @@
+DEMO SAMPLE - SYNTHETIC DATA - NOT A REAL DOCUMENT
+BANK STATEMENT
+Statement period: 1 October 2026 to 31 October 2026
+Account number: 00123456
+Opening balance: 2,400.00 USD
+Closing balance: 3,150.25 USD

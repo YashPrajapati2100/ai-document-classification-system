@@ -1,0 +1,127 @@
+[
+  {
+    "file": "invoice-txt.txt",
+    "label": "Invoice",
+    "format": "txt"
+  },
+  {
+    "file": "invoice-docx.docx",
+    "label": "Invoice",
+    "format": "docx"
+  },
+  {
+    "file": "invoice-native-pdf.pdf",
+    "label": "Invoice",
+    "format": "native-pdf"
+  },
+  {
+    "file": "invoice-scan-png.png",
+    "label": "Invoice",
+    "format": "scan-png"
+  },
+  {
+    "file": "invoice-scan-pdf.pdf",
+    "label": "Invoice",
+    "format": "scan-pdf"
+  },
+  {
+    "file": "contract-txt.txt",
+    "label": "Contract",
+    "format": "txt"
+  },
+  {
+    "file": "contract-docx.docx",
+    "label": "Contract",
+    "format": "docx"
+  },
+  {
+    "file": "contract-native-pdf.pdf",
+    "label": "Contract",
+    "format": "native-pdf"
+  },
+  {
+    "file": "contract-scan-png.png",
+    "label": "Contract",
+    "format": "scan-png"
+  },
+  {
+    "file": "contract-scan-pdf.pdf",
+    "label": "Contract",
+    "format": "scan-pdf"
+  },
+  {
+    "file": "kyc-txt.txt",
+    "label": "KYC Document",
+    "format": "txt"
+  },
+  {
+    "file": "kyc-docx.docx",
+    "label": "KYC Document",
+    "format": "docx"
+  },
+  {
+    "file": "kyc-native-pdf.pdf",
+    "label": "KYC Document",
+    "format": "native-pdf"
+  },
+  {
+    "file": "kyc-scan-png.png",
+    "label": "KYC Document",
+    "format": "scan-png"
+  },
+  {
+    "file": "kyc-scan-pdf.pdf",
+    "label": "KYC Document",
+    "format": "scan-pdf"
+  },
+  {
+    "file": "bank-statement-txt.txt",
+    "label": "Bank Statement",
+    "format": "txt"
+  },
+  {
+    "file": "bank-statement-docx.docx",
+    "label": "Bank Statement",
+    "format": "docx"
+  },
+  {
+    "file": "bank-statement-native-pdf.pdf",
+    "label": "Bank Statement",
+    "format": "native-pdf"
+  },
+  {
+    "file": "bank-statement-scan-png.png",
+    "label": "Bank Statement",
+    "format": "scan-png"
+  },
+  {
+    "file": "bank-statement-scan-pdf.pdf",
+    "label": "Bank Statement",
+    "format": "scan-pdf"
+  },
+  {
+    "file": "claim-form-txt.txt",
+    "label": "Claim Form",
+    "format": "txt"
+  },
+  {
+    "file": "claim-form-docx.docx",
+    "label": "Claim Form",
+    "format": "docx"
+  },
+  {
+    "file": "claim-form-native-pdf.pdf",
+    "label": "Claim Form",
+    "format": "native-pdf"
+  },
+  {
+    "file": "claim-form-scan-png.png",
+    "label": "Claim Form",
+    "format": "scan-png"
+  },
+  {
+    "file": "claim-form-scan-pdf.pdf",
+    "label": "Claim Form",
+    "format": "scan-pdf"
+  }
+]

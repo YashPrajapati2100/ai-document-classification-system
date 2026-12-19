@@ -1,0 +1,34 @@
+[
+  {
+    "route": "/",
+    "violations": []
+  },
+  {
+    "route": "/upload",
+    "violations": []
+  },
+  {
+    "route": "/documents",
+    "violations": []
+  },
+  {
+    "route": "/review",
+    "violations": []
+  },
+  {
+    "route": "/categories",
+    "violations": []
+  },
+  {
+    "route": "/models",
+    "violations": []
+  },
+  {
+    "route": "/audit",
+    "violations": []
+  },
+  {
+    "route": "/users",
+    "violations": []
+  }
+]

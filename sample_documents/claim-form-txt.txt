@@ -1,0 +1,6 @@
+DEMO SAMPLE - SYNTHETIC DATA - NOT A REAL DOCUMENT
+CLAIM FORM
+Claim number: 0931
+Policy number: P-22817
+Incident date: 12 October 2026
+Reimbursement requested: 480.00 USD

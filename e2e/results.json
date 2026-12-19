@@ -1,0 +1,14 @@
+[
+  {
+    "step": "the app opens to the dashboard without a sign-in step",
+    "result": "PASS"
+  },
+  {
+    "step": "upload a document and see it classified",
+    "result": "PASS"
+  },
+  {
+    "step": "review an unknown document through the screen",
+    "result": "PASS"
+  }
+]

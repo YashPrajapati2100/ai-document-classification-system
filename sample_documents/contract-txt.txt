@@ -1,0 +1,6 @@
+DEMO SAMPLE - SYNTHETIC DATA - NOT A REAL DOCUMENT
+SERVICES AGREEMENT
+This agreement is made between Acme Ltd and Globex Corp.
+The parties agree to the terms below.
+Governing law: England and Wales.
+Signed for each party:

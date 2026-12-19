@@ -1,0 +1,7 @@
+DEMO SAMPLE - SYNTHETIC DATA - NOT A REAL DOCUMENT
+INVOICE 2026-0142
+Bill to: Northwind Traders
+Invoice number 2026-0142
+Amount due: 1,250.00 USD
+Due date: 30 November 2026
+Subtotal 1,160.00   VAT 90.00

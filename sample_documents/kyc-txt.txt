@@ -1,0 +1,7 @@
+DEMO SAMPLE - SYNTHETIC DATA - NOT A REAL DOCUMENT
+Know your customer form
+Full name: Jane Doe
+Date of birth: 1984-03-02
+Passport number: 512345678
+Proof of address: utility bill dated October 2026
+Beneficial owner: Jane Doe, 100 percent
